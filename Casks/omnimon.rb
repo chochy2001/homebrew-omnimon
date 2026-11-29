@@ -1,11 +1,11 @@
 cask "omnimon" do
-  version "6.6.6"
-  sha256 "8293a3f22f507b1144cb4492197176c0db4c537aeacf314c7521984fd0a289f2"
+  version "6.8.1"
+  sha256 "3a0676f867ee1d1976170a58f7608e16199913fbc0d24363aa7200caa7aaa175"
 
-  url "https://github.com/chochy2001/omnimon/releases/download/v#{version}/OmniMon-#{version}-macOS-Universal.dmg"
+  url "https://github.com/CAPDESIS/omnimon/releases/download/v#{version}/OmniMon-#{version}-macOS-Universal.dmg"
   name "OmniMon"
   desc "Cross-platform system monitor, process manager, and AI assistant"
-  homepage "https://github.com/chochy2001/omnimon"
+  homepage "https://github.com/CAPDESIS/omnimon"
 
   depends_on macos: :ventura
 
