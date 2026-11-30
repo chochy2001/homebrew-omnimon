@@ -1,6 +1,6 @@
 cask "omnimon" do
-  version "6.8.1"
-  sha256 "3a0676f867ee1d1976170a58f7608e16199913fbc0d24363aa7200caa7aaa175"
+  version "6.8.2"
+  sha256 "e9df28b6e3b8f5810111d72133119b1c9571bb579f757b589ce171958fa10936"
 
   url "https://github.com/CAPDESIS/omnimon/releases/download/v#{version}/OmniMon-#{version}-macOS-Universal.dmg"
   name "OmniMon"
