@@ -42,7 +42,7 @@ brew uninstall --zap --cask omnimon
 
 ## Troubleshooting
 
-OmniMon's current macOS release is not yet signed and notarized. If Gatekeeper blocks it, keep the quarantine protection in place and wait for a signed and notarized release.
+If Gatekeeper blocks launch, keep quarantine protection in place and wait for a Developer ID-signed, notarized release.
 
 ## Upstream
 
