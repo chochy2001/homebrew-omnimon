@@ -42,11 +42,7 @@ brew uninstall --zap --cask omnimon
 
 ## Troubleshooting
 
-If macOS Gatekeeper blocks the app on first launch, remove the quarantine attribute:
-
-```bash
-sudo xattr -rd com.apple.quarantine /Applications/OmniMon.app
-```
+If Gatekeeper blocks launch, keep quarantine protection in place and wait for a Developer ID-signed, notarized release.
 
 ## Upstream
 
