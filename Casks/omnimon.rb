@@ -11,14 +11,6 @@ cask "omnimon" do
 
   app "OmniMon.app"
 
-  postflight_steps do
-    run "/usr/bin/xattr",
-        args:           ["-rd", "com.apple.quarantine", "/Applications/OmniMon.app"],
-        must_succeed:   false,
-        writable_paths: ["OmniMon.app"],
-        writable_base:  :appdir
-  end
-
   uninstall quit: "com.omnimon.desktop"
 
   zap trash: [
