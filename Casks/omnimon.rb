@@ -29,7 +29,6 @@ cask "omnimon" do
 
     OmniMon also runs in your menu bar tray.
 
-    If macOS blocks the app, run:
-      sudo xattr -rd com.apple.quarantine /Applications/OmniMon.app
+    If Gatekeeper blocks launch, keep quarantine protection in place and wait for a Developer ID-signed, notarized release.
   EOS
 end
