@@ -23,7 +23,7 @@ jobs:
           persist-credentials: false
       - name: Update Homebrew
         run: brew update
-      - name: Style, audit and zap coverage
+      - name: Livecheck, style, audit and zap coverage
         run: scripts/check-cask.sh
       - name: The check rejects broken casks
         run: tests/check-cask-test.sh

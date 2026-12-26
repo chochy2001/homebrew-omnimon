@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Loads the cask through Homebrew itself and fails on style, audit or zap gaps.
+# Loads the cask through Homebrew itself and fails on livecheck, style, audit or zap gaps.
 # Homebrew only audits casks that live in a tap, so it uses a temporary one.
 # Usage: scripts/check-cask.sh [path/to/omnimon.rb]
 set -euo pipefail
@@ -40,6 +40,7 @@ if [[ "$has_trust" == 1 ]]; then
   "$brew" trust "$tap"
 fi
 
+"$brew" ruby -- "$root/tests/livecheck_strategy.rb" "$tap/omnimon"
 "$brew" style "$tap/omnimon"
 "$brew" audit --cask --strict "$tap/omnimon"
 "$brew" info --cask --json=v2 "$tap/omnimon" | python3 -I "$root/tests/zap_coverage.py"
