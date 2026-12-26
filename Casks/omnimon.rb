@@ -13,13 +13,24 @@ cask "omnimon" do
 
   uninstall quit: "com.omnimon.desktop"
 
-  zap trash: [
-    "~/.config/macmon",
-    "~/.local/share/macmon",
-    "~/Library/Application Support/com.omnimon.desktop",
-    "~/Library/Caches/com.omnimon.desktop",
-    "~/Library/Preferences/com.omnimon.desktop.plist",
-  ]
+  zap launchctl: "com.omnimon.memory-guard",
+      trash:     [
+        "~/.config/macmon",
+        "~/.config/omnimon/memory-guard.conf",
+        "~/.local/bin/omnimon-memory-guard",
+        "~/.local/lib/omnimon-memory-guard",
+        "~/.local/share/macmon",
+        "~/.local/state/omnimon-memory-guard",
+        "~/Library/Application Support/com.omnimon.desktop",
+        "~/Library/Caches/com.omnimon.desktop",
+        "~/Library/LaunchAgents/com.omnimon.memory-guard.plist",
+        "~/Library/LaunchAgents/OmniMon.plist",
+        "~/Library/Logs/com.omnimon.desktop",
+        "~/Library/Preferences/com.omnimon.desktop.plist",
+        "~/Library/Saved Application State/com.omnimon.desktop.savedState",
+        "~/Library/WebKit/com.omnimon.desktop",
+      ],
+      rmdir:     "~/.config/omnimon"
 
   caveats <<~EOS
     OmniMon is now in your Applications folder.

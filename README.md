@@ -34,7 +34,8 @@ Remove the application bundle:
 brew uninstall --cask omnimon
 ```
 
-To also remove configuration, local data, caches, and preferences (`zap`):
+To also remove configuration, local data, caches, preferences, the auto-start
+entry and the optional memory guard agent (`zap`):
 
 ```bash
 brew uninstall --zap --cask omnimon
