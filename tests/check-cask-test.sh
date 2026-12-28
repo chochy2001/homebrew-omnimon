@@ -34,5 +34,11 @@ expect_rejected "dropped zap path" "missing zap trash: ~/Library/WebKit/com.omni
   '/Library\/WebKit\/com\.omnimon\.desktop/d'
 expect_rejected "memory guard left running" "missing zap launchctl: com.omnimon.memory-guard" \
   's/launchctl: "com\.omnimon\.memory-guard"/launchctl: "com.omnimon.other"/'
+expect_rejected "no livecheck" "livecheck strategy must be :github_latest" \
+  '/^  livecheck do$/,/^  end$/d'
+expect_rejected "livecheck over git tags" "livecheck strategy must be :github_latest" \
+  's/^    strategy :github_latest$/    strategy :git/'
+expect_rejected "livecheck away from the download" "livecheck url must be :url" \
+  's/^    url :url$/    url :homepage/'
 
 exit "$failed"
